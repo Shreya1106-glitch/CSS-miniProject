@@ -1,0 +1,35 @@
+@media (max-width: 450px) {
+    h1 {
+        background-color: red;
+    }
+}
+
+@media (max-width: 700px) {
+    h1 {
+        background-color: greenyellow;
+    }
+}
+
+@media (max-width: 900px) {
+    h1 {
+        background-color: pink;
+    }
+}
+
+@media (min-width: 200px) and (max-width: 500px) {
+    h1 {
+        background-color: magenta;
+    }
+}
+
+@media (orientation: landscape) {
+    h1 {
+        background-color: greenyellow;
+    }
+}
+
+@media (orientation: portrait) {
+    h1 {
+        background-color: pink;
+    }
+}
